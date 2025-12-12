@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basis Theory Clone</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #fff; color: #111; }
+
+    .features {
+        img {
+          width: 16px;
+          height: 16px;
+          margin-right: 8px;
+        }
+    }
+    .top-banner {
+      background: #d9ffb3;
+      padding: 10px;
+      text-align: center;
+      font-size: 14px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .navbar:hover {
+      background: #f9f9f9;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+
+    .nav-left { display: flex; align-items: center; gap: 25px; }
+    .nav-left ul { list-style: none; display: flex; gap: 25px; }
+    .nav-left ul li { cursor: pointer; font-size: 15px; font-weight: 500; }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+    }
+
+    .nav-right button {
+      padding: 10px 20px;
+      border: none;
+      margin-left: 10px;
+      cursor: pointer;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .login { background: transparent; border: 1px solid #000; }
+    .demo { background: #000; color: #fff; }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 70px 50px;
+      gap: 40px;
+    }
+
+    .hero-text { max-width: 50%; }
+    .hero-text h1 {
+      font-size: 58px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 25px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .features span {
+      display: inline-block;
+      margin-bottom: 30px;
+      margin-right: 12px;
+      background: #f4f4f4;
+      padding: 7px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .hero-buttons button {
+      padding: 14px 24px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      margin-right: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-primary { background: #00b894; color: white; }
+    .btn-primary:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 18px rgba(0, 184, 148, 0.4);
+      background: #00d4a4;
+    }
+    .btn-secondary { background: white; border: 1px solid #000; }
+    .btn-secondary:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+      background: #f7f7f7;
+    }
+
+    .hero-img img {
+      margin-right: 100px;
+      width: 500px;
+      border-radius: 22px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .brands {
+      text-align: center;
+      padding: 50px 0;
+      background: #000;
+      color: #fff;
+    }
+
+    .brand-logos {
+      margin-top: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      font-size: 22px;
+      opacity: 0.9;
+    }
+
+    .brand-logos i { font-size: 28px; }
+
+    @media (max-width: 1100px) {
+      .hero-text h1 { font-size: 46px; }
+      .hero-img img { width: 420px; }
+    }
+
+    @media (max-width: 900px) {
+      .hero { flex-direction: column; text-align: center; }
+      .hero-text { max-width: 100%; }
+      .hero-img img { width: 350px; margin-top: 25px; }
+      .navbar { padding: 20px; }
+      .nav-left ul { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .hero-text h1 { font-size: 38px; }
+      .hero-text p { font-size: 16px; }
+      .brand-logos { flex-wrap: wrap; gap: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-banner">Basis Theory Raises $35M to Power Agentic Commerce and the Next Era of Merchant Payments.</header>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="se.png" class="logo">
+      <ul>
+        <li>Use Cases</li>
+        <li>Solutions</li>
+        <li>Why Basis Theory</li>
+        <li>Pricing</li>
+        <li>Blog</li>
+        <li>Docs</li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <button class="login">Login</button>
+      <button class="demo">Get a demo</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Built to keep<br>customers transacting</h1>
+      <p>More than a token vault—Basis Theory routes, tokenizes,
+        and optimizes your payments to drive conversion,
+        resilience, and retention.</p>
+
+      <div class="features">
+        <span> <img src="uptrend.png" alt="">Boost authorization rates</span>
+        <span> <img src="downtrend.png" alt="">Reduce churn</span>
+        <span> <img src="arrows.png" alt="">Route to any PSP</span>
+      </div>
+
+      <div class="hero-buttons">
+        <button class="btn-primary">Request a demo</button>
+        <button class="btn-secondary">Start implementing</button>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <img src="11.png" />
+    </div>
+  </section>
+
+  <section class="brands">
+    <p>Innovative merchants work with the Basis Theory Payment Vault</p>
+    <div class="brand-logos">
+      <i class="fab fa-pinterest"></i>
+      <i class="fas fa-building"></i>
+      <i class="fas fa-university"></i>
+      <i class="fab fa-paypal"></i>
+      <i class="fa-brands fa-cc-visa"></i>
+      <i class="fa-brands fa-cc-mastercard"></i>
+      <i class="fa-brands fa-cc-amex"></i>
+      <i class="fa-brands fa-cc-discover"></i>
+      <i class="fa-brands fa-apple-pay"></i>
+      <i class="fa-brands fa-google-pay"></i>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.body.style.opacity = 0;
+      setTimeout(() => {
+        document.body.style.transition = "opacity 1s";
+        document.body.style.opacity = 1;
+      }, 100);
+    });
+  </script>
+</body>
+</html>
